@@ -1,4 +1,4 @@
-# Why is my wallet Balance not showing in ForkFarmer?
+### Why is my wallet Balance not showing in ForkFarmer?
 
 If you installed a new fork and you never issued a "<forkname> wallet show" you probably have not skipped the Backup message. Open up a console (Windows:Rightclick on the fork=>Explore=>CMD or Powershell; Linux:Rightclick on the Fork=>Explore=>Open Terminal) and type "<forkname> wallet show". Skip the message using the "s" button. From now on your balance should show. This message only occures once after a fresh install.
 
