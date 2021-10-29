@@ -18,14 +18,14 @@ Rightclick on one of the column headers. Now you get a whole list of all possibl
 #W = Number of Wallets that are detected for each fork
 ETW = Estimated Time of Winning; The time you SHOULD win a block. Does not guarantee that you will win within this timeframe.
 Equity = The Sum of your Balance multiplied by the current Price of the Fork
-FN = Full Node*
-WN = Wallet Node*
+FN = Full Node
+WN = Wallet Node
 
-*Some farmers dont want or need to run a Full Node of a fork. This Checkbox also determines how this forks will be started if you start them using  Forkfarmer.
+Some farmers dont want or need to run a Full Node of a fork. This Checkbox also determines how this forks will be started if you start them using  Forkfarmer.
 
-FN & WN = start farmer
-FN = start harvester, start wallet
-WN = start farmer-no-wallet
-Neither = start harvester
+* FN & WN = start farmer
+* FN = start harvester, start wallet
+* WN = start farmer-no-wallet
+* Neither = start harvester
 
 You can also edit this in ForkFarmer if you for example wish to add the "-r" option. Rightclick any fork => Action => Edit Start
