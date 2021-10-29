@@ -8,7 +8,7 @@ If you installed a new fork and you never issued a "<forkname> wallet show" you 
 
 ### I see many columns in Screenshots of other Users that I dont have. How can I make them visible?
 
-Rightclick on one of the column headers. How you get a whole list of all possible columns that ForkFarmer can show.
+Rightclick on one of the column headers. Now you get a whole list of all possible columns that ForkFarmer can show.
 
 
 
