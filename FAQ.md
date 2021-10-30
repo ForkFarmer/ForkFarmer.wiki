@@ -15,11 +15,11 @@ Rightclick on one of the column headers. Now you get a whole list of all possibl
 
 ### What does #W; FN; WN; ETW; Equity in the Column Headers even mean?
 
-#W = Number of Wallets that are detected for each fork
-ETW = Estimated Time of Winning; The time you SHOULD win a block. Does not guarantee that you will win within this timeframe.
-Equity = The Sum of your Balance multiplied by the current Price of the Fork
-FN = Full Node
-WN = Wallet Node
+*#W = Number of Wallets that are detected for each fork
+*ETW = Estimated Time of Winning; The time you SHOULD win a block. Does not guarantee that you will win within this timeframe.
+*Equity = The Sum of your Balance multiplied by the current Price of the Fork
+*FN = Full Node
+*WN = Wallet Node
 
 Some farmers dont want or need to run a Full Node of a fork. This Checkbox also determines how this forks will be started if you start them using  Forkfarmer.
 
