@@ -24,8 +24,8 @@ Rightclick on one of the column headers. Now you get a whole list of all possibl
 Some farmers dont want or need to run a Full Node of a fork. This Checkbox also determines how this forks will be started if you start them using  Forkfarmer.
 
 * FN & WN = start farmer
-* FN = start harvester, start wallet
-* WN = start farmer-no-wallet
+* FN = start farmer-no-wallet
+* WN = start wallet
 * Neither = start harvester
 
 You can also edit this in ForkFarmer if you for example wish to add the "-r" option. Rightclick any fork => Action => Edit Start
