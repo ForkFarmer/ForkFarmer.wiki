@@ -1,14 +1,8 @@
 # FAQ
 
-### Why is my wallet Balance not showing in ForkFarmer?
+### I see many columns in Screenshots of other Users that I don't have. How can I make them visible?
 
-If you installed a new fork and you never issued a "<forkname> wallet show" you probably have not skipped the Backup message. Open up a console (Windows:Rightclick on the fork => Explore => CMD or Powershell; Linux:Rightclick on the Fork => Explore => Open Terminal) and type "<forkname> wallet show". Skip the message using the "s" button. From now on your balance should show. This message only occures once after a fresh install.
-
-
-
-### I see many columns in Screenshots of other Users that I dont have. How can I make them visible?
-
-Rightclick on one of the column headers. Now you get a whole list of all possible columns that can be shown by ForkFarmer.
+Righ-tclick on one of the column headers. Now you get a whole list of all possible columns that can be shown by ForkFarmer.
 
 
 
